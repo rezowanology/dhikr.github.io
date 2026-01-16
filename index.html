@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Dhikr Counter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-app">
+        <header>
+            <div class="status-bar">
+                <div class="status-item">
+                    <span class="label">Target</span>
+                    <span id="set-cnt" class="value">0</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">Cycles</span>
+                    <span id="set-cycle" class="value">0</span>
+                </div>
+            </div>
+            <h2>Dhikr Counter</h2>
+        </header>
+
+        <div class="setup-section">
+            <div class="input-row">
+                <input type="number" id="max-count" placeholder="Beads" min="0">
+                <input type="number" id="cycle-count" placeholder="Sets" min="0">
+                <button class="btn-set" id="set-btn">Set</button>
+            </div>
+        </div>
+
+        <div class="counter-display">
+            <div class="outer-ring">
+                <div class="inner-circle">
+                    <h1 id="count">0</h1>
+                    <p>Current</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span id="tasbih-done">0</span>
+                <label>Completed</label>
+            </div>
+            <div class="stat-box">
+                <span id="spiritual-goal">0</span>
+                <label>Total Goals</label>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="increment-btn" class="main-btn" disabled>Tap to Count</button>
+            <button id="reset-btn" class="reset-link" disabled>Reset Session</button>
+        </div>
+        
+        <div id="success-message" class="toast"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
